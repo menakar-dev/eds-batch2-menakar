@@ -31,3 +31,324 @@
     order: unset;
   }
 }
+
+/* Promo and benefits variants are distinct authored blocks. */
+/* stylelint-disable no-descending-specificity */
+.columns.columns-plant-promo > div {
+  display: grid;
+  grid-template-columns: 88px minmax(0, 1fr) 64px;
+  align-items: center;
+  gap: 20px;
+  max-width: 920px;
+  min-height: 112px;
+  margin-inline: auto;
+  padding: 12px 24px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: linear-gradient(110deg, var(--color-background), var(--color-card));
+  box-shadow: var(--shadow-sm);
+}
+
+.columns.columns-plant-promo > div > div {
+  min-width: 0;
+  order: unset;
+}
+
+.columns.columns-plant-promo > div > .columns-img-col {
+  display: grid;
+  width: 100%;
+  height: 84px;
+  place-items: center;
+}
+
+.columns.columns-plant-promo > div > .columns-img-col:first-child img {
+  width: 76px;
+  height: 84px;
+  object-fit: contain;
+}
+
+.columns.columns-plant-promo > div > .columns-img-col:last-child img {
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+}
+
+.columns.columns-plant-promo > div > div:not(.columns-img-col) h1,
+.columns.columns-plant-promo > div > div:not(.columns-img-col) h2,
+.columns.columns-plant-promo > div > div:not(.columns-img-col) h3,
+.columns.columns-plant-promo > div > div:not(.columns-img-col) h4,
+.columns.columns-plant-promo > div > div:not(.columns-img-col) h5,
+.columns.columns-plant-promo > div > div:not(.columns-img-col) h6 {
+  margin: 0 0 4px;
+  color: var(--color-primary);
+  font-size: clamp(18px, 2vw, 24px);
+  line-height: 1.2;
+}
+
+.columns.columns-plant-promo > div > div:not(.columns-img-col) p {
+  margin: 0;
+  color: var(--color-text-secondary);
+  font-size: clamp(14px, 1.4vw, 16px);
+  line-height: 1.4;
+}
+
+.columns.columns-plant-promo > div > div:not(.columns-img-col) a {
+  display: none;
+}
+
+.columns.columns-benefits > div {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 16px;
+}
+
+.columns.columns-benefits > div > div {
+  display: grid;
+  grid-template-columns: 64px 1px minmax(0, 1fr);
+  grid-template-rows: auto auto;
+  align-content: center;
+  align-items: center;
+  column-gap: 12px;
+  min-width: 0;
+  padding: 16px;
+  border-radius: var(--radius-lg);
+  background-color: var(--color-background);
+}
+
+.columns.columns-benefits > div > div::before {
+  width: 1px;
+  height: 56px;
+  background-color: var(--color-primary);
+  content: "";
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  justify-self: center;
+  opacity: 0.5;
+}
+
+.columns.columns-benefits > div > div > picture,
+.columns.columns-benefits > div > div > .columns-img-col,
+.columns.columns-benefits > div > div > p:has(picture) {
+  box-sizing: border-box;
+  display: grid;
+  width: 64px;
+  height: 64px;
+  margin: 0;
+  padding: 10px;
+  border-radius: 50%;
+  background-color: var(--color-surface);
+  grid-column: 1;
+  grid-row: 1 / span 2;
+  place-items: center;
+}
+
+.columns.columns-benefits > div > div > p:has(picture) picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.columns.columns-benefits > div > div img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.columns.columns-benefits > div > div h1,
+.columns.columns-benefits > div > div h2,
+.columns.columns-benefits > div > div h3,
+.columns.columns-benefits > div > div h4,
+.columns.columns-benefits > div > div h5,
+.columns.columns-benefits > div > div h6 {
+  grid-column: 3;
+  grid-row: 1;
+  margin: 0;
+  color: var(--color-primary);
+  font-size: clamp(18px, 2vw, 24px);
+  line-height: 1.2;
+}
+
+.columns.columns-benefits > div > div p:not(:has(picture)) {
+  grid-column: 3;
+  grid-row: 2;
+  margin: 4px 0 0;
+  color: var(--color-text-secondary);
+  font-size: clamp(14px, 1.4vw, 17px);
+  line-height: 1.3;
+}
+
+.columns.columns-statistics > div {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 20px;
+}
+
+.columns.columns-statistics > div > div {
+  display: grid;
+  grid-template-columns: 72px minmax(0, 1fr);
+  grid-template-rows: auto auto;
+  align-content: center;
+  align-items: center;
+  column-gap: 16px;
+  min-width: 0;
+  padding: 24px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background-color: var(--color-surface);
+  box-shadow: var(--shadow-sm);
+}
+
+.columns.columns-statistics > div > div > p:has(picture) {
+  box-sizing: border-box;
+  display: grid;
+  width: 72px;
+  height: 72px;
+  grid-column: 1;
+  grid-row: 1 / span 2;
+  margin: 0;
+  border-radius: 50%;
+  padding: 12px;
+  background-color: var(--color-background);
+  place-items: center;
+}
+
+.columns.columns-statistics > div > div > p:has(picture) img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.columns.columns-statistics > div > div h1,
+.columns.columns-statistics > div > div h2,
+.columns.columns-statistics > div > div h3,
+.columns.columns-statistics > div > div h4,
+.columns.columns-statistics > div > div h5,
+.columns.columns-statistics > div > div h6 {
+  grid-column: 2;
+  grid-row: 1;
+  margin: 0;
+  color: var(--color-primary);
+  font-size: clamp(24px, 3vw, 36px);
+  line-height: 1.1;
+}
+
+.columns.columns-statistics > div > div p:not(:has(picture)) {
+  grid-column: 2;
+  grid-row: 2;
+  margin: 6px 0 0;
+  color: var(--color-text-secondary);
+  font-size: clamp(14px, 1.4vw, 16px);
+  line-height: 1.35;
+}
+
+.section > .default-content-wrapper:has(> #plants-make-life-better) {
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: 88px minmax(0, 1fr) 64px;
+  grid-template-rows: auto auto;
+  align-items: center;
+  column-gap: 20px;
+  max-width: 968px;
+  min-height: 112px;
+  margin-inline: auto;
+  padding: 12px 24px;
+  text-align: center;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: linear-gradient(110deg, var(--color-background), var(--color-card));
+  box-shadow: var(--shadow-sm);
+}
+
+.section > .default-content-wrapper:has(> #plants-make-life-better) > h1,
+.section > .default-content-wrapper:has(> #plants-make-life-better) > h2,
+.section > .default-content-wrapper:has(> #plants-make-life-better) > h3,
+.section > .default-content-wrapper:has(> #plants-make-life-better) > h4,
+.section > .default-content-wrapper:has(> #plants-make-life-better) > h5,
+.section > .default-content-wrapper:has(> #plants-make-life-better) > h6 {
+  grid-column: 2;
+  grid-row: 1;
+  margin: 0 0 4px;
+  color: var(--color-primary);
+  font-size: clamp(18px, 2vw, 24px);
+  line-height: 1.2;
+}
+
+.section > .default-content-wrapper:has(> #plants-make-life-better) > p:not(:has(picture, a)) {
+  grid-column: 2;
+  grid-row: 2;
+  margin: 0;
+  color: var(--color-text-secondary);
+  font-size: clamp(14px, 1.4vw, 16px);
+  line-height: 1.4;
+}
+
+.section > .default-content-wrapper:has(> #plants-make-life-better) > p:has(a) {
+  display: none;
+}
+
+.section > .default-content-wrapper:has(> #plants-make-life-better) > p:has(picture):first-child {
+  grid-column: 1;
+  grid-row: 1 / span 2;
+  margin: 0;
+}
+
+.section > .default-content-wrapper:has(> #plants-make-life-better) > p:has(picture):last-child {
+  grid-column: 3;
+  grid-row: 1 / span 2;
+  margin: 0;
+}
+
+.section > .default-content-wrapper:has(> #plants-make-life-better) > p:has(picture) img {
+  display: block;
+  width: 100%;
+  height: 84px;
+  object-fit: contain;
+}
+
+@media (width <= 900px) {
+  .columns.columns-benefits > div {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (width <= 600px) {
+  .columns.columns-benefits > div {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .columns.columns-plant-promo > div,
+  .section > .default-content-wrapper:has(> #plants-make-life-better) {
+    grid-template-columns: 56px minmax(0, 1fr) 44px;
+    gap: 10px;
+    min-height: 96px;
+    padding: 10px 12px;
+  }
+
+  .columns.columns-plant-promo > div > .columns-img-col:first-child img {
+    width: 56px;
+    height: 68px;
+  }
+
+  .columns.columns-plant-promo > div > .columns-img-col:last-child img {
+    width: 42px;
+    height: 42px;
+  }
+
+  .columns.columns-plant-promo > div > .columns-img-col,
+  .section > .default-content-wrapper:has(> #plants-make-life-better) > p:has(picture) img {
+    height: 68px;
+  }
+
+  .columns.columns-statistics > div {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .columns.columns-statistics > div > div {
+    padding: 18px;
+  }
+}
+/* stylelint-enable no-descending-specificity */

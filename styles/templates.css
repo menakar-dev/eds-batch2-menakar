@@ -1,0 +1,54 @@
+/* HOME PAGE */
+
+.template-home .hero {
+  margin-bottom: 80px;
+}
+
+/* SHOP PAGE */
+
+.template-shop .filters {
+  width: 280px;
+}
+
+.template-shop .products {
+  flex: 1;
+}
+
+/* PRODUCT DETAIL */
+
+.template-product .gallery {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+}
+
+/* CART */
+
+.template-cart .cart-summary {
+  background: var(--color-card);
+}
+
+/* CHECKOUT */
+
+.template-checkout .checkout-wrapper {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 32px;
+}
+
+/* PROFILE */
+
+.template-profile .profile-sidebar {
+  width: 280px;
+}
+
+/* WISHLIST */
+
+.template-wishlist .wishlist-items {
+  gap: 24px;
+}
+
+/* ORDER */
+
+.template-orders .order-card {
+  margin-bottom: 24px;
+}

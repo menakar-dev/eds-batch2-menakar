@@ -1,0 +1,57 @@
+/* HEADER */
+
+.header {
+  background: var(--color-surface);
+  padding: 20px 0;
+}
+
+/* HERO */
+
+.hero {
+  background: var(--color-background);
+  min-height: 700px;
+}
+
+.hero-content {
+  max-width: 600px;
+}
+
+.hero-image img {
+  width: 100%;
+}
+
+/* CATEGORY */
+
+.categories {
+  background: var(--color-card);
+}
+
+/* PRODUCTS */
+
+.product-list {
+  background: var(--color-surface);
+}
+
+/* TESTIMONIAL */
+
+.testimonials {
+  background: var(--color-background);
+}
+
+/* NEWSLETTER */
+
+.newsletter {
+  background: linear-gradient(
+  135deg,
+  var(--color-primary),
+  var(--color-secondary)
+  );
+  color: white;
+}
+
+/* FOOTER */
+
+.footer {
+  background: var(--color-primary);
+  color: white;
+}

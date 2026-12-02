@@ -74,6 +74,37 @@ function buildWidgetAutoBlocks(main) {
 }
 
 /**
+ * Builds the product details block on product pages.
+ * @param {Element} main The main container element
+ */
+function buildProductDetailAutoBlock(main) {
+  if (main !== document.querySelector('main')) return;
+  if (!/^\/products\/[^/]+\/[^/]+\/?$/.test(window.location.pathname)) return;
+  if (main.querySelector('.product-details')) return;
+
+  const productDetails = buildBlock('product-details', { elems: [] });
+  const section = document.createElement('div');
+  section.append(productDetails);
+  main.replaceChildren(section);
+}
+
+/**
+ * Converts the authored story and mission columns on the About page into the About Us block.
+ * @param {Element} main The container element
+ */
+function buildAboutUsAutoBlock(main) {
+  if (!/^\/pages\/about-us\/?$/.test(window.location.pathname)) return;
+
+  const aboutUsColumns = [...main.querySelectorAll('div.columns')].find((block) => {
+    const titles = [...block.querySelectorAll('h1, h2, h3, h4, h5, h6, strong')]
+      .map((title) => title.textContent.trim().toLowerCase());
+    return ['our story', 'our mission'].every((title) => titles.includes(title));
+  });
+
+  if (aboutUsColumns) aboutUsColumns.classList.replace('columns', 'about-us');
+}
+
+/**
  * Builds all synthetic blocks in a container element.
  * @param {Element} main The container element
  */
@@ -97,6 +128,8 @@ function buildAutoBlocks(main) {
       });
     }
     buildWidgetAutoBlocks(main);
+    buildProductDetailAutoBlock(main);
+    buildAboutUsAutoBlock(main);
   } catch (error) {
     // eslint-disable-next-line no-console
     console.error('Auto Blocking failed', error);

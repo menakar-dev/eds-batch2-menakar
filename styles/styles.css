@@ -10,6 +10,18 @@
  * governing permissions and limitations under the License.
  */
 
+@import url("./tokens.css");
+@import url("./typography.css");
+@import url("./layout.css");
+@import url("./utilities.css");
+@import url("./buttons.css");
+@import url("./forms.css");
+@import url("./cards.css");
+@import url("./footer.css");
+@import url("./blocks.css");
+@import url("./templates.css");
+@import url("./responsive.css");
+
 :root {
   /* colors */
   --background-color: white;
@@ -70,16 +82,6 @@
   }
 }
 
-body {
-  display: none;
-  margin: 0;
-  background-color: var(--background-color);
-  color: var(--text-color);
-  font-family: var(--body-font-family);
-  font-size: var(--body-font-size-m);
-  line-height: 1.6;
-}
-
 body.appear {
   display: block;
 }
@@ -104,7 +106,7 @@ h3,
 h4,
 h5,
 h6 {
-  margin-top: 0.8em;
+  margin-top: 0.5em;
   margin-bottom: 0.25em;
   font-family: var(--heading-font-family);
   font-weight: 600;
@@ -126,7 +128,7 @@ ul,
 pre,
 blockquote {
   margin-top: 0.8em;
-  margin-bottom: 0.25em;
+  margin-bottom: 1.8em;
 }
 
 code,
@@ -155,14 +157,9 @@ button {
 
 /* links */
 a:any-link {
-  color: var(--link-color);
+  color: var(--color-primary);
   text-decoration: none;
   overflow-wrap: break-word;
-}
-
-a:hover {
-  color: var(--link-hover-color);
-  text-decoration: underline;
 }
 
 /* buttons */
@@ -199,18 +196,18 @@ button.button:disabled {
 
 a.button.primary,
 button.button.primary {
-  border-color: var(--text-color);
-  background-color: var(--text-color);
-  color: var(--background-color);
+  border-color: var(--color-primary);
+  background-color: var(--color-primary);
+  color: var(--color-surface);
 }
 
 a.button.primary:hover,
 a.button.primary:focus-visible,
 button.button.primary:hover,
 button.button.primary:focus-visible {
-  border-color: var(--dark-color);
-  background-color: var(--dark-color);
-  color: var(--light-color);
+  border-color: var(--color-primary-hover);
+  background-color: var(--color-primary-hover);
+  color: var(--color-surface);
 }
 
 a.button.primary[aria-disabled="true"],
@@ -219,9 +216,9 @@ a.button.primary[aria-disabled="true"]:focus-visible,
 button.button.primary:disabled,
 button.button.primary:disabled:hover,
 button.button.primary:disabled:focus-visible {
-  background-color: var(--light-color);
-  border-color: var(--light-color);
-  color: var(--dark-color);
+  background-color: var(--color-card);
+  border-color: var(--color-card);
+  color: var(--color-text-secondary);
 }
 
 a.button.secondary,

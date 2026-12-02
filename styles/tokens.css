@@ -1,0 +1,106 @@
+:root {
+
+  /* ========================================
+     COLORS
+  ======================================== */
+
+  --color-primary: #245C36;
+  --color-primary-hover: #1C4A2A;
+  --color-secondary: #55A630;
+  --color-accent: #82C91E;
+
+  --color-background: #EEF5EC;
+  --color-surface: #FFFFFF;
+  --color-card: #DCE8D8;
+
+  --color-border: #D9E2D5;
+
+  --color-text-primary: #1F2937;
+  --color-text-secondary: #6B7280;
+
+  --color-success: #2E7D32;
+  --color-warning: #F59E0B;
+  --color-danger: #DC2626;
+
+  /* ========================================
+     TYPOGRAPHY
+  ======================================== */
+
+  --font-primary: "Poppins", sans-serif;
+  --font-secondary: "Inter", sans-serif;
+  --font-content: "Source Sans Pro", sans-serif;
+
+  --font-size-h1: 56px;
+  --font-size-h2: 48px;
+  --font-size-h3: 36px;
+  --font-size-h4: 28px;
+  --font-size-h5: 24px;
+  --font-size-h6: 20px;
+
+  --font-size-body-lg: 18px;
+  --font-size-body: 16px;
+  --font-size-small: 14px;
+  --font-size-caption: 12px;
+
+  /* ========================================
+     SPACING
+  ======================================== */
+
+  --space-xxs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+  --space-3xl: 64px;
+  --space-4xl: 80px;
+  --space-5xl: 120px;
+
+  /* ========================================
+     BORDER RADIUS
+  ======================================== */
+
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-2xl: 32px;
+  --radius-round: 999px;
+
+  /* ========================================
+     SHADOWS
+  ======================================== */
+
+  --shadow-sm: 0 2px 6px rgba(0,0,0,.05);
+
+  --shadow-md: 0 6px 20px rgba(0,0,0,.08);
+
+  --shadow-lg: 0 12px 30px rgba(0,0,0,.12);
+
+  --shadow-xl: 0 20px 50px rgba(0,0,0,.15);
+
+  /* ========================================
+     CONTAINERS
+  ======================================== */
+
+  --container-sm: 768px;
+  --container-md: 1024px;
+  --container-lg: 1280px;
+  --container-xl: 1440px;
+
+  /* ========================================
+     TRANSITIONS
+  ======================================== */
+
+  --transition-fast: .3s ease;
+
+  /* Breakpoints */
+
+  --bp-mobile: 768px;
+  --bp-tablet: 1024px;
+  --bp-desktop: 1280px;
+  --bp-large: 1440px;
+
+}

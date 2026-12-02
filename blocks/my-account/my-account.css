@@ -1,0 +1,371 @@
+.my-account {
+  color: var(--color-text-primary);
+}
+
+.account-message {
+  color: var(--color-danger);
+}
+
+.account-page {
+  max-width: 1120px;
+  min-height: 480px;
+  margin: 0 auto;
+  padding: 28px 24px;
+  border-radius: var(--radius-md);
+  background: #edf5eb;
+}
+
+.account-page > h1 {
+  margin: 0 0 20px;
+  color: var(--color-primary);
+  font-size: clamp(26px, 3vw, 36px);
+}
+
+.account-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+  overflow-x: auto;
+  border-bottom: 1px solid var(--color-border);
+  scrollbar-width: thin;
+}
+
+.account-tab {
+  flex: 0 0 auto;
+  min-height: 44px;
+  padding: 10px 16px;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  background: transparent;
+  color: var(--color-text-secondary);
+  cursor: pointer;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.account-tab[aria-selected="true"] {
+  border-bottom-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.account-tab:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: -2px;
+}
+
+.account-panel {
+  min-height: 350px;
+  padding: 24px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-sm);
+}
+
+.account-panel-content > h2 {
+  margin: 0 0 20px;
+  color: var(--color-text-primary);
+  font-size: 20px;
+}
+
+.account-profile-form {
+  display: grid;
+  width: min(100%, 560px);
+  gap: 16px;
+}
+
+.account-photo-row {
+  display: grid;
+  justify-items: start;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.account-avatar {
+  display: grid;
+  width: 76px;
+  height: 76px;
+  overflow: hidden;
+  border-radius: 50%;
+  background: #e8eee8;
+  color: var(--color-primary);
+  font-size: 24px;
+  font-weight: 700;
+  place-items: center;
+}
+
+.account-avatar img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.account-photo-button {
+  position: relative;
+  color: var(--color-primary);
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.account-photo-button input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
+.account-photo-button:focus-within {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 3px;
+}
+
+.account-field {
+  display: grid;
+  gap: 6px;
+}
+
+.account-field label {
+  color: var(--color-text-secondary);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.account-field input {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 40px;
+  padding: 8px 10px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xs);
+  background: var(--color-surface);
+  color: var(--color-text-primary);
+  font: inherit;
+  font-size: 14px;
+}
+
+.account-field input:focus {
+  border-color: var(--color-primary);
+  outline: 2px solid rgb(36 92 54 / 15%);
+}
+
+.account-save-button,
+.account-remove-button {
+  width: fit-content;
+  min-height: 38px;
+  padding: 8px 16px;
+  border: 0;
+  border-radius: var(--radius-xs);
+  background: var(--color-primary);
+  color: var(--color-surface);
+  cursor: pointer;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.account-save-button:hover,
+.account-save-button:focus-visible,
+.account-remove-button:hover,
+.account-remove-button:focus-visible {
+  background: var(--color-primary-hover);
+}
+
+.account-status {
+  min-height: 1.4em;
+  margin: -8px 0 0;
+  color: var(--color-success);
+  font-size: 13px;
+}
+
+.account-empty {
+  margin: 0;
+  padding: 20px;
+  border-radius: var(--radius-xs);
+  background: #f5f8f4;
+  color: var(--color-text-secondary);
+  font-size: 14px;
+}
+
+.account-order-list,
+.account-address-list {
+  display: grid;
+  gap: 12px;
+}
+
+.account-order-card,
+.account-address-card {
+  padding: 16px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xs);
+}
+
+.account-order-header,
+.account-order-items li,
+.account-order-total {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.account-order-header {
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.account-order-header span {
+  color: var(--color-text-secondary);
+  font-size: 13px;
+}
+
+.account-order-items {
+  display: grid;
+  gap: 8px;
+  margin: 12px 0;
+  padding: 0;
+  list-style: none;
+}
+
+.account-order-items li {
+  font-size: 13px;
+}
+
+.account-order-items li span {
+  color: var(--color-text-secondary);
+}
+
+.account-order-total {
+  padding-top: 10px;
+  border-top: 1px solid var(--color-border);
+  font-size: 14px;
+}
+
+.account-wishlist-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.account-wishlist-card {
+  display: grid;
+  align-content: start;
+  gap: 8px;
+  min-width: 0;
+}
+
+.account-wishlist-image {
+  display: block;
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: var(--radius-xs);
+  background: #e8eee8;
+}
+
+.account-wishlist-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.account-wishlist-title {
+  color: var(--color-primary);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.account-wishlist-price {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.account-payment-list {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.account-payment-list li {
+  padding: 12px 14px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xs);
+}
+
+.account-address-card {
+  display: grid;
+  gap: 5px;
+  font-size: 14px;
+}
+
+.account-address-detail {
+  color: var(--color-text-secondary);
+}
+
+.account-settings-form {
+  display: grid;
+  justify-items: start;
+  gap: 18px;
+}
+
+.account-setting-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.account-setting-checkbox {
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  accent-color: var(--color-primary);
+}
+
+@media (width <= 768px) {
+  .account-page {
+    min-height: 0;
+    padding: 20px 16px;
+  }
+
+  .account-panel {
+    min-height: 280px;
+    padding: 18px;
+  }
+
+  .account-wishlist-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (width <= 480px) {
+  .account-page {
+    padding: 16px 12px;
+  }
+
+  .account-tabs {
+    gap: 2px;
+  }
+
+  .account-tab {
+    padding-inline: 12px;
+    font-size: 13px;
+  }
+
+  .account-panel {
+    padding: 14px;
+  }
+
+  .account-wishlist-grid {
+    gap: 12px;
+  }
+}

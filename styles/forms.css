@@ -1,0 +1,28 @@
+input,
+textarea,
+select {
+  width: 100%;
+  padding: 14px 1px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: var(--color-primary);
+  outline: none;
+}
+
+.form-error {
+  border-color: var(--color-danger);
+}
+
+.form-success {
+  border-color: var(--color-success);
+}
+
+.search-input {
+  border-radius: var(--radius-round);
+}
